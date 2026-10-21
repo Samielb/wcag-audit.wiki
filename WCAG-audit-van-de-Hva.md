@@ -2,6 +2,7 @@ Voor deze opdracht heb ik de website van de HvA gekozen: https://www.hva.nl/.
 
 Lighthouse Accessibility
 Met Lighthouse controleer ik de toegankelijkheid van de website.
+<img width="849" height="339" alt="image" src="https://github.com/user-attachments/assets/2b69c589-019b-4e9d-afb5-0ab39f540aac" />
 
 Score: 100%.
 
