@@ -6,7 +6,6 @@ Met Lighthouse controleer ik de toegankelijkheid van de website.
 
 Score: 100%.
 
-Image
 Wat gaat goed?
 
 De website heeft een skiplink.
